@@ -1,16 +1,101 @@
-# React + Vite
+# Subodh Singh Bhadauria Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive professional portfolio website built using React, Vite, Tailwind CSS, and Framer Motion.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio showcases the professional journey, achievements, skills, and leadership experience of **Subodh Singh Bhadauria**, a Sales & Business Development Leader with over 20 years of experience across Telecom, Hospitality, Enterprise IT Solutions, and Technology Consulting.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Modern Executive Portfolio Design
+* Responsive Across All Devices
+* Animated Hero Section
+* Career Journey Timeline
+* Professional Achievements Section
+* Skills & Expertise Showcase
+* Education & Certifications
+* Contact Information Section
+* Resume Download Option
+* Loading Screen Animation
+* Scroll Progress Indicator
+* Back-to-Top Navigation
+* Smooth Scrolling Experience
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* Vite
+* Tailwind CSS
+* Framer Motion
+* Lucide React Icons
+
+## Professional Highlights
+
+* 20+ Years of Sales & Business Development Experience
+* Enterprise IT Solutions Consulting
+* Telecom & Hospitality Industry Expertise
+* Cyber Security & Cloud Solutions Sales
+* Team Leadership & Channel Management
+* Customer Relationship Management
+* Digital Transformation Consulting
+
+## Current Role
+
+**Senior Sales Manager**
+Navdeep Technologies Pvt. Ltd. (2023 – Present)
+
+Focused on:
+
+* Enterprise IT Solutions
+* Cyber Security Solutions
+* Cloud & Data Center Solutions
+* Managed IT Services
+* System Integration
+* Digital Transformation Initiatives
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/subodh-singh-portfolio.git
+```
+
+Navigate to the project:
+
+```bash
+cd subodh-singh-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Contact
+
+**Subodh Singh Bhadauria**
+
+📍 Pune, Maharashtra, India
+
+📧 [subodh121.singh@gmail.com](mailto:subodh121.singh@gmail.com)
+
+📞 +91 9890611611
+
+## License
+
+This project is created for personal branding and professional portfolio purposes.
