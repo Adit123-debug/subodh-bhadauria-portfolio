@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #1B2A4A;
+  color: #F5F0E8;
+  font-family: Inter, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+.timeline-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.timeline-scroll::-webkit-scrollbar-track {
+  background: #16233D;
+  border-radius: 20px;
+}
+
+.timeline-scroll::-webkit-scrollbar-thumb {
+  background: #D4A843;
+  border-radius: 20px;
+}
+
+.timeline-scroll::-webkit-scrollbar-thumb:hover {
+  background: #e0b84f;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
